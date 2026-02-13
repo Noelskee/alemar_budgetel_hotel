@@ -1,0 +1,7 @@
+{
+  "name": "Alemar Budgetel Hotel Management System",
+  "description": "A comprehensive hotel management platform for Alemar Budgetel, featuring guest reservations with tiered duration options, admin dashboards for housekeeping, reporting, and front desk operations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
